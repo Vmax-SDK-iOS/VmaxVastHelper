@@ -20151,34 +20151,34 @@
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-vast\/VmaxVastHelper\/VmaxVastHelper\/Source\/VmaxXmlParser.swift",
       "kind": "Array",
       "offset": 297,
-      "length": 30,
-      "value": "[1.0, 2.0, 3.0, 4.0, 4.1, 4.2]"
+      "length": 35,
+      "value": "[1.0, 2.0, 3.0, 4.0, 4.1, 4.2, 4.3]"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-vast\/VmaxVastHelper\/VmaxVastHelper\/Source\/VmaxXmlParser.swift",
       "kind": "IntegerLiteral",
-      "offset": 575,
+      "offset": 580,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-vast\/VmaxVastHelper\/VmaxVastHelper\/Source\/VmaxXmlParser.swift",
       "kind": "BooleanLiteral",
-      "offset": 1206,
+      "offset": 1211,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-vast\/VmaxVastHelper\/VmaxVastHelper\/Source\/VmaxXmlParser.swift",
       "kind": "BooleanLiteral",
-      "offset": 1237,
+      "offset": 1242,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-vast\/VmaxVastHelper\/VmaxVastHelper\/Source\/VmaxXmlParser.swift",
       "kind": "Dictionary",
-      "offset": 12668,
+      "offset": 12673,
       "length": 3,
       "value": "[]"
     },

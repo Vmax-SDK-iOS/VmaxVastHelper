@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/VmaxVastHelper-Swift.h</key>
 		<data>
-		9MgKJ6nfsngXNW9X+dBMEXvvW6Q=
+		QQqldUgunk4x42YRbeYORFnSK7c=
 		</data>
 		<key>Headers/VmaxVastHelper.h</key>
 		<data>
@@ -18,27 +18,27 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		xv4tvdOs4As03a3ZC4/k7pICaig=
+		gXufDDglfeHwoK3jqiqDxrNUS6E=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		BCgvEwt5NzzUhST1OrxhqSiUpfc=
+		3BZ93Jje7qi11VBZxv9BXlEpf3M=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		+JA1NKEg4a/Qz1xr2K9Cvj2sxxU=
+		f/NtRzHfgfKkxPOqTo9C7tE1frk=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		eZLpAYNqHgMM+qv8TrN4TnGx2M8=
+		n91riZnn+THZ9zGyvUCOQvRJgJE=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		+JA1NKEg4a/Qz1xr2K9Cvj2sxxU=
+		f/NtRzHfgfKkxPOqTo9C7tE1frk=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		YcxrNPaJH2VPWvEFdi9kjAbfkJ8=
+		YCdN0hEcG+RwAuChkzIDmhxoHq8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -58,7 +58,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			F7H+lBqUp0GtST4XyHrrqGZyngDqxXE03me10kJtGP4=
+			GOjQwTHUdcimZkBvCkNvWY6SkwBILAOKAgQ90zfRrQk=
 			</data>
 		</dict>
 		<key>Headers/VmaxVastHelper.h</key>
@@ -72,35 +72,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hLHVx3eWfdJX+roOk8jNQdZu9jjd4HhuAnv35BYhbmE=
+			XBBOIjB9WgX0QY6arhtDpqdjCvsp8TGwCjef1QRzpZs=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			18jgIIxGVsElpEYWsaHvEUgByvUS06hOU9OI90NdNXU=
+			tquBYWzz0GUwL2S6xT+1OlakssgASzUU3m0z1rL1WUs=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			68KMyHfoBdpByWZKbXG0WJB5NsvZH6lb5Dq0SFgAV0A=
+			q/bn1HA6E5md93G/Zi+wAL7A/TpFZnOo71MIb7KYW/o=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			18jgIIxGVsElpEYWsaHvEUgByvUS06hOU9OI90NdNXU=
+			tquBYWzz0GUwL2S6xT+1OlakssgASzUU3m0z1rL1WUs=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hvImGVTWJo/XBR1mdlfoK1c+XmMsn7CJSgG1oPZXtH0=
+			s9iLLSRHzqXP/ff1bRJUDOqcpoZYYzihZaqquYWCeeg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

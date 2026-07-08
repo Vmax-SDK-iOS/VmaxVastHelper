@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/VmaxVastHelper-Swift.h</key>
 		<data>
-		YXNlHndqYnU6usylaQxaPJ4hjBY=
+		JzSXa2ZfCJEcIYlxQ07r/2Oba1s=
 		</data>
 		<key>Headers/VmaxVastHelper.h</key>
 		<data>
@@ -18,47 +18,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		6PQ5zcX9WPYPTeWtMfullm8kImU=
+		MoWZo+sZDAuKMx9fgxqR2Ui3/cI=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		BCgvEwt5NzzUhST1OrxhqSiUpfc=
+		3BZ93Jje7qi11VBZxv9BXlEpf3M=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		SBE59+12/hXUxhbXeyvEtN2+Yy4=
+		xlMLuygaks/5czwggV7qChhhvOE=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		HC0kPwpsQT6SV+FG5SwWKOEiWMc=
+		vm2ep5LdzT0qAg/mVZJBru6GE1A=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		SBE59+12/hXUxhbXeyvEtN2+Yy4=
+		xlMLuygaks/5czwggV7qChhhvOE=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		takhWjiu/FQafF5OKng4H4LFQdY=
+		bgb1gkaWFui7u4lSK3w4hcBPxBY=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		BCgvEwt5NzzUhST1OrxhqSiUpfc=
+		3BZ93Jje7qi11VBZxv9BXlEpf3M=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		i/j73TztDY5iXmxyKposGUNLq8Y=
+		Z9ywIOpVVGkkKPtfx2mEHBBMaK4=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		MtHZ17sexdbRNN0hGZgLV4sfKto=
+		zCmyHzhAeO+M6AXCN+EGInFjQB4=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		i/j73TztDY5iXmxyKposGUNLq8Y=
+		Z9ywIOpVVGkkKPtfx2mEHBBMaK4=
 		</data>
 		<key>Modules/VmaxVastHelper.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		XhaP3N4mUkaKxw9SgDvwgTeyWnU=
+		xnKUIHMglxe685CO4n66cG/3hPc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -78,7 +78,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uyQlh/3/ot8y+/uhGkNlMszL9vSNbrxJDd4vRUbaPLQ=
+			I+w5W0N74KoNbF6MUccc9/T1qjro9rbqwOLr3P4I3ds=
 			</data>
 		</dict>
 		<key>Headers/VmaxVastHelper.h</key>
@@ -92,70 +92,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hLHVx3eWfdJX+roOk8jNQdZu9jjd4HhuAnv35BYhbmE=
+			XBBOIjB9WgX0QY6arhtDpqdjCvsp8TGwCjef1QRzpZs=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LwJgsxUG6HvUItMS07ePLg0+5By8JVLdlFJU2ljnwjg=
+			lRDuSTAJ+n0r0OgWuc1Ou4oBO/oM7e90h3ChbrFXSmY=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BihAH2pHbr/3FE65Z433UogAczKdE6TvZkMREd58Y+U=
+			S5UpU9lU5mlZNm80KiSrKSi+mtNL7TWCLQKo3IfdO/Y=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LwJgsxUG6HvUItMS07ePLg0+5By8JVLdlFJU2ljnwjg=
+			lRDuSTAJ+n0r0OgWuc1Ou4oBO/oM7e90h3ChbrFXSmY=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ktIYNmXWcar5sLJ9DwMHcahVMpcbG+71UU3IgHvKaCs=
+			AOItyy+pD6vrLwEhlnyOPbfVCh5KIncX6ZcJfGKd6N4=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hLHVx3eWfdJX+roOk8jNQdZu9jjd4HhuAnv35BYhbmE=
+			XBBOIjB9WgX0QY6arhtDpqdjCvsp8TGwCjef1QRzpZs=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			G0hMfpHxD1zJURuPLGRotZW8YnimH3mryoQW9I1iqLM=
+			0wl+gJ/XWDJB7mkY05KFuWzU2daU5c8CLlV5HbU7uxQ=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2WOGbxctHH/cHtphalJTkHV0UyZ7oDiaLPOzCRm32LA=
+			OZEbqSInNV3/ZVohikJFzAivMwiVOj2v2Wy/EM8yHrE=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			G0hMfpHxD1zJURuPLGRotZW8YnimH3mryoQW9I1iqLM=
+			0wl+gJ/XWDJB7mkY05KFuWzU2daU5c8CLlV5HbU7uxQ=
 			</data>
 		</dict>
 		<key>Modules/VmaxVastHelper.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			G2eKO1fGZ0fkS2ThMNsZMfMqXdwe7cl80EOUAoHKY1k=
+			I2jFv8GcLocqJhzFMt9YFQWhhqPA/NPnNFR0GVsEOmU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
